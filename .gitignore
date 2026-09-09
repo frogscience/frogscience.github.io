@@ -1,0 +1,42 @@
+# Memória e contexto de IA vivem no vault. O único ponto de entrada da área
+# fica fora deste workspace; nenhuma subpasta guarda prompt, brief ou cópia de
+# trabalho de agente.
+AGENTS.md
+**/.claude/
+**/.codex/
+**/.cursor/
+**/.aider*
+**/CLAUDE.md
+**/GEMINI.md
+**/HANDOFF.md
+**/*_BRIEF.md
+**/START_HERE.md
+**/SNAPSHOT.md
+**/PENDENCIAS_ABERTAS.md
+**/PROMPT.md
+**/.codex-finalizer/
+cc-science/
+cc-design/
+**/agent-inputs/
+
+AGENTS.md
+**/AGENTS.md
+**/.claude/
+**/.codex/
+**/.cursor/
+**/.aider*
+**/.cc-history/
+**/CLAUDE.md
+**/GEMINI.md
+**/HANDOFF.md
+**/MEMORY.md
+**/INSIGHTS.md
+**/*_BRIEF.md
+**/START_HERE.md
+**/SNAPSHOT.md
+**/PENDENCIAS_ABERTAS.md
+**/PROMPT.md
+**/.codex-finalizer/
+cc-science/
+cc-design/
+**/agent-inputs/
