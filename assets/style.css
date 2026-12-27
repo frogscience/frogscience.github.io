@@ -1,19 +1,19 @@
 /* frogscience.github.io — soft neo-brutalism
-   Cream paper, thick black borders, hard offset shadows, pastel cards,
+   Pale sage paper, thick black borders, hard offset shadows, pastel cards,
    heavy rounded sans. Content lives in the HTML; this file is the whole
    visual layer. No build step, no framework, no webfont dependency. */
 
 :root {
   --ink: #1c1811;
   --ink-soft: #574e3d;
-  --paper: #f8eed6;
-  --card: #fffdf6;
-  --yellow: #f9d976;
-  --yellow-soft: #f7e9b8;
-  --pink: #f3b7c8;
-  --blue: #a9d4f2;
-  --green: #b9dfc0;
-  --orange: #f2a65a;
+  --paper: #eef3df;
+  --card: #fbfdf4;
+  --yellow: #9fd08a;
+  --yellow-soft: #d9eec9;
+  --pink: #b7ddc8;
+  --blue: #a8d8cf;
+  --green: #8fcb9b;
+  --orange: #d9b36c;
   --border: 2.5px solid var(--ink);
   --radius: 16px;
   --shadow: 5px 6px 0 var(--ink);
@@ -28,12 +28,12 @@
   :root {
     --ink: #171410;
     --ink-soft: #4c4436;
-    --paper: #2a2419;
-    --card: #fff8e8;
+    --paper: #17251c;
+    --card: #f2f7e8;
   }
-  body { color: #f3ead2; }
-  header.masthead .role, .section-note { color: #d8cbab; }
-  footer { color: #d8cbab; }
+  body { color: #e6f0dc; }
+  header.masthead .role, .section-note { color: #bcd2ae; }
+  footer { color: #bcd2ae; }
   footer a { color: var(--yellow); }
 }
 
