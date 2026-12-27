@@ -19,8 +19,8 @@ identically from a local file and from Pages.
   settled, not while it is a draft.
 - Clients, survey locations and report contents are confidential. Describe
   methods in general terms only.
-- Unreleased software is marked as such. `BAT.ranID` stays marked
-  "not yet released" until the shared layer is separated from client data.
+- Unreleased software is marked as such. `BAT.ICO` is the current software name and stays marked
+  "in development" while its public release is being prepared.
 
 ## Local preview
 
